@@ -79,6 +79,7 @@
     color: #4a4a4a;
     font-size: 1.02rem;
     line-height: 1.5;
+    text-wrap: balance;
   }
 
   .contact {
@@ -140,6 +141,7 @@
     font-weight: 600;
     line-height: 1.45;
     overflow-wrap: break-word;
+    text-wrap: balance;
   }
 
   .entry .date {
@@ -206,12 +208,72 @@
     }
   }
 
+  /* ---------- Wide screens: sidebar + content ---------- */
+
+  @media (min-width: 780px) {
+    .page {
+      display: grid;
+      grid-template-columns: clamp(15rem, 23vw, 18rem) minmax(0, 1fr);
+      column-gap: clamp(2.25rem, 4.5vw, 4.5rem);
+      align-items: start;
+      max-width: 68rem;
+    }
+
+    .contact li {
+      display: block;
+    }
+
+    .contact li:not(:last-child)::after {
+      content: none;
+    }
+
+    .contact li + li {
+      margin-top: 2px;
+    }
+
+    .content > section:first-child {
+      margin-top: 0.4rem;
+    }
+
+    footer {
+      grid-column: 1 / -1;
+    }
+  }
+
+  /* Keep the sidebar in view on tall enough screens (e.g. laptops, desktops);
+     on short landscape phones it scrolls normally with the page. */
+  @media (min-width: 780px) and (min-height: 620px) {
+    header {
+      position: sticky;
+      top: clamp(2rem, 5vh, 3.5rem);
+    }
+  }
+
   /* ---------- Print ---------- */
 
   @media print {
     .page {
+      display: block;
       max-width: 100%;
       padding: 0;
+    }
+
+    header {
+      position: static;
+    }
+
+    .contact li {
+      display: inline;
+    }
+
+    .contact li:not(:last-child)::after {
+      content: "·";
+      color: #b5b5b5;
+      margin: 0 10px;
+    }
+
+    .content > section:first-child {
+      margin-top: 26px;
     }
 
     body {
@@ -251,6 +313,8 @@
       validation for clinical prediction rules.
     </p>
   </header>
+
+  <div class="content">
 
   <section id="education">
     <h2>Education</h2>
@@ -332,6 +396,8 @@
       <div class="date">Jul 2025 &ndash; Present</div>
     </div>
   </section>
+
+  </div>
 
   <footer>
     <span>&copy; 2026 Yuntao Xue</span>
