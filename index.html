@@ -348,12 +348,12 @@
           <a href="https://github.com/yuntaoxue2026/BASE-2dFMM">code</a>
         </p>
         <p class="desc">
-          I proposed BASE, a smoothing method for two-dimensional functional mixed-effects models in which a
-          scalar covariate may shift, scale, or reshape a time profile. It keeps the day-average direction,
-          rotates day contrasts into a residual covariance basis, and chooses the temporal smoothing within
-          each block by a plug-in risk criterion, so the choice of basis and the flexibility of block-specific
-          smoothing can be evaluated separately. BASE improved estimation over the standard GCV smoother in
-          simulations and on NHANES data, and showed when pooling contrasts is preferable.
+          I developed BASE, a smoothing method for two-dimensional functional mixed-effects models. In these
+          models, a scalar covariate can shift, scale, or reshape a time profile. BASE keeps the day-average
+          direction, represents day contrasts in a residual covariance basis, and selects the smoothing in
+          each block with a plug-in risk criterion. The basis and the smoothing can thus be chosen
+          separately. BASE gave more accurate estimates than the standard GCV smoother in simulations and on
+          NHANES data. It also shows when pooling contrasts is the better choice.
         </p>
       </div>
       <div class="date">2026</div>
@@ -367,12 +367,13 @@
           <a href="https://doi.org/10.21203/rs.3.rs-12184264/v1">doi:10.21203/rs.3.rs-12184264/v1</a>
         </p>
         <p class="desc">
-          I tested whether a hypoglycemia warning policy for continuous glucose monitoring would keep its
-          false-alert budget when moved to independent cohorts with type 1 diabetes. I fit a logistic
-          regression model in DCLP3, set alert thresholds under a nominal budget, and applied the frozen model
-          and thresholds unchanged to an internal test set and two external pediatric cohorts (DCLP5, PEDAP).
-          The policy met its budget where it was developed but exceeded it externally while recall looked
-          similar, showing that internal calibration can understate the false-alert burden in a new population.
+          I tested if a hypoglycemia warning policy for continuous glucose monitoring keeps its false-alert
+          budget in independent type 1 diabetes cohorts. I trained a logistic regression model on DCLP3 and
+          set alert thresholds under a nominal false-alert budget. I then applied the frozen model and
+          thresholds to an internal test set and two external cohorts of children (DCLP5, PEDAP). The policy
+          stayed within budget in the development data. In both external cohorts it went over budget, while
+          recall stayed similar. This shows that internal calibration can understate the false-alert burden
+          in a new population.
         </p>
       </div>
       <div class="date">2026</div>
