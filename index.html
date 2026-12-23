@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yuntao Xue</title>
+<meta name="description" content="Yuntao Xue is a master's student in Artificial Intelligence for Science at The Chinese University of Hong Kong, working on functional data analysis, mixed-effects models, and the validation of clinical prediction rules.">
+<meta name="author" content="Yuntao Xue">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Yuntao Xue">
+<meta property="og:description" content="M.Sc. student in Artificial Intelligence for Science, The Chinese University of Hong Kong.">
+<meta property="og:url" content="https://yuntaoxue2026.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='10'%20fill='%231c1c1c'/%3E%3Ctext%20x='32'%20y='44'%20font-family='Georgia,serif'%20font-size='34'%20fill='%23ffffff'%20text-anchor='middle'%3EYX%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --ink: #1c1c1c;
+    --body: #2b2b2b;
+    --muted: #575757;
+    --faint: #8a8a8a;
+    --rule: #e3e1dc;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    margin: 0;
+    background: #ffffff;
+    color: var(--ink);
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    line-height: 1.62;
+    font-kerning: normal;
+    text-rendering: optimizeLegibility;
+  }
+
+  .page {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 76px 28px 56px;
+  }
+
+  a {
+    color: var(--ink);
+    text-decoration: underline;
+    text-decoration-color: #b6b6b6;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+  }
+
+  a:hover {
+    text-decoration-color: var(--ink);
+  }
+
+  a:focus-visible {
+    outline: 2px solid #1c1c1c;
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+
+  /* ---------- Header ---------- */
+
+  header h1 {
+    margin: 0 0 10px;
+    font-size: 2.05rem;
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -0.005em;
+  }
+
+  .role {
+    margin: 0;
+    color: #4a4a4a;
+    font-size: 1.02rem;
+    line-height: 1.5;
+  }
+
+  .contact {
+    list-style: none;
+    margin: 18px 0 0;
+    padding: 0;
+    font-size: 0.95rem;
+  }
+
+  .contact li {
+    display: inline;
+  }
+
+  .contact li:not(:last-child)::after {
+    content: "·";
+    color: #b5b5b5;
+    margin: 0 10px;
+  }
+
+  .about {
+    margin: 30px 0 0;
+    color: #333333;
+  }
+
+  /* ---------- Sections ---------- */
+
+  section {
+    margin-top: 46px;
+  }
+
+  section h2 {
+    margin: 0 0 6px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--rule);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #3a3a3a;
+  }
+
+  .entry {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 28px;
+    padding-top: 18px;
+  }
+
+  .entry + .entry {
+    margin-top: 20px;
+    padding-top: 22px;
+    border-top: 1px solid #f0efec;
+  }
+
+  .entry h3 {
+    margin: 0;
+    font-size: 1.02rem;
+    font-weight: 600;
+    line-height: 1.45;
+  }
+
+  .entry .date {
+    padding-top: 4px;
+    font-size: 0.9rem;
+    color: var(--faint);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+    text-align: right;
+  }
+
+  .org {
+    margin: 3px 0 0;
+    color: #444444;
+    font-size: 0.97rem;
+  }
+
+  .meta {
+    margin: 5px 0 0;
+    color: var(--muted);
+    font-size: 0.92rem;
+  }
+
+  .desc {
+    margin: 11px 0 0;
+    color: var(--body);
+    font-size: 0.98rem;
+  }
+
+  /* ---------- Footer ---------- */
+
+  footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 20px;
+    justify-content: space-between;
+    margin-top: 56px;
+    padding-top: 18px;
+    border-top: 1px solid var(--rule);
+    color: var(--faint);
+    font-size: 0.85rem;
+  }
+
+  /* ---------- Small screens ---------- */
+
+  @media (max-width: 560px) {
+    .page {
+      padding: 48px 20px 40px;
+    }
+
+    header h1 {
+      font-size: 1.85rem;
+    }
+
+    .entry {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .entry .date {
+      order: -1;
+      padding: 0 0 3px;
+      font-size: 0.84rem;
+      text-align: left;
+    }
+  }
+
+  /* ---------- Print ---------- */
+
+  @media print {
+    .page {
+      max-width: 100%;
+      padding: 0;
+    }
+
+    body {
+      font-size: 10.5pt;
+      line-height: 1.5;
+    }
+
+    a {
+      color: #000000;
+      text-decoration: none;
+    }
+
+    section {
+      margin-top: 26px;
+    }
+
+    .entry {
+      break-inside: avoid;
+    }
+  }
+</style>
+</head>
+<body>
+<main class="page">
+
+  <header>
+    <h1>Yuntao Xue</h1>
+    <p class="role">M.Sc. student in Artificial Intelligence for Science<br>The Chinese University of Hong Kong</p>
+    <ul class="contact">
+      <li><a href="mailto:yuntao325@outlook.com">yuntao325@outlook.com</a></li>
+      <li><a href="https://github.com/yuntaoxue2026" rel="me">GitHub</a></li>
+      <li><a href="https://orcid.org/0009-0009-6942-1755" rel="me">ORCID</a></li>
+    </ul>
+    <p class="about">
+      I am a master's student in Artificial Intelligence for Science at The Chinese University of Hong Kong.
+      My research interests include functional data analysis, mixed-effects models, and risk estimation and
+      validation for clinical prediction rules.
+    </p>
+  </header>
+
+  <section id="education">
+    <h2>Education</h2>
+
+    <div class="entry">
+      <div>
+        <h3>M.Sc. in Artificial Intelligence for Science</h3>
+        <p class="org">The Chinese University of Hong Kong, Faculty of Science</p>
+      </div>
+      <div class="date">2026 &ndash; 2028 (expected)</div>
+    </div>
+
+    <div class="entry">
+      <div>
+        <h3>B.Sc. in Statistics</h3>
+        <p class="org">The Chinese University of Hong Kong, Shenzhen, School of Data Science</p>
+      </div>
+      <div class="date">2022 &ndash; 2026</div>
+    </div>
+  </section>
+
+  <section id="research">
+    <h2>Research Experience</h2>
+
+    <div class="entry">
+      <div>
+        <h3>Structure-Adaptive Smoothing in a Structural Eigenbasis for Two-Dimensional Functional Mixed-Effects Models</h3>
+        <p class="meta">
+          Preprint (in review), Research Square, 2026 &middot;
+          <a href="https://doi.org/10.21203/rs.3.rs-12161663/v1">doi:10.21203/rs.3.rs-12161663/v1</a> &middot;
+          <a href="https://github.com/yuntaoxue2026/BASE-2dFMM">code</a>
+        </p>
+        <p class="desc">
+          I developed BASE, a smoother for two-dimensional functional mixed-effects models in which a scalar
+          covariate may shift, scale, or reshape the time profile. It preserves the day-average direction,
+          rotates day contrasts into a residual covariance basis, and stacks temporal smoothers within each
+          block using a plug-in risk criterion. In simulations it reduced mean integrated squared error by
+          22&ndash;61% relative to the GCV smoother of the Cao framework, and across 16 cohort, weighting, and
+          target settings on NHANES data it gave lower held-out slope discrepancy.
+        </p>
+      </div>
+      <div class="date">2026</div>
+    </div>
+
+    <div class="entry">
+      <div>
+        <h3>External Validation of Hypoglycemia Warning Thresholds Across Type 1 Diabetes Cohorts: Event Detection and Potential False-Alert Burden</h3>
+        <p class="meta">
+          Preprint (in review), Research Square, 2026 &middot;
+          <a href="https://doi.org/10.21203/rs.3.rs-12184264/v1">doi:10.21203/rs.3.rs-12184264/v1</a>
+        </p>
+        <p class="desc">
+          I tested whether a continuous glucose monitoring policy for hypoglycemia warnings would meet its
+          false-alert budget when applied unchanged to independent cohorts with type 1 diabetes. I developed a
+          logistic regression model in DCLP3, selected alert thresholds under a nominal budget of two potential
+          false alerts per scheduled patient-day, and applied the frozen model and thresholds to an internal
+          test set and two external pediatric cohorts (DCLP5 and PEDAP). Every strategy met the budget
+          internally but exceeded it in both external cohorts, while recall stayed at about 79&ndash;83%.
+        </p>
+      </div>
+      <div class="date">2026</div>
+    </div>
+  </section>
+
+  <footer>
+    <span>&copy; 2026 Yuntao Xue</span>
+    <span>Last updated December 2026</span>
+  </footer>
+
+</main>
+</body>
+</html>
