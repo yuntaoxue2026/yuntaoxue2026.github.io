@@ -278,12 +278,10 @@
           <a href="https://github.com/yuntaoxue2026/BASE-2dFMM">code</a>
         </p>
         <p class="desc">
-          I developed BASE, a smoother for two-dimensional functional mixed-effects models in which a scalar
-          covariate may shift, scale, or reshape the time profile. It preserves the day-average direction,
-          rotates day contrasts into a residual covariance basis, and stacks temporal smoothers within each
-          block using a plug-in risk criterion. In simulations it reduced mean integrated squared error by
-          22&ndash;61% relative to the GCV smoother of the Cao framework, and across 16 cohort, weighting, and
-          target settings on NHANES data it gave lower held-out slope discrepancy.
+          I proposed BASE, a block-wise adaptive smoother for two-dimensional functional mixed-effects models
+          that chooses the contrast basis and the amount of temporal smoothing from a plug-in risk criterion.
+          In simulations it reduced mean integrated squared error by 22&ndash;61% over the GCV smoother of the
+          Cao framework, and it lowered held-out slope discrepancy on NHANES data.
         </p>
       </div>
       <div class="date">2026</div>
@@ -297,15 +295,32 @@
           <a href="https://doi.org/10.21203/rs.3.rs-12184264/v1">doi:10.21203/rs.3.rs-12184264/v1</a>
         </p>
         <p class="desc">
-          I tested whether a continuous glucose monitoring policy for hypoglycemia warnings would meet its
-          false-alert budget when applied unchanged to independent cohorts with type 1 diabetes. I developed a
-          logistic regression model in DCLP3, selected alert thresholds under a nominal budget of two potential
-          false alerts per scheduled patient-day, and applied the frozen model and thresholds to an internal
-          test set and two external pediatric cohorts (DCLP5 and PEDAP). Every strategy met the budget
-          internally but exceeded it in both external cohorts, while recall stayed at about 79&ndash;83%.
+          I tested whether a continuous glucose monitoring policy for hypoglycemia warnings would hold its
+          false-alert budget in independent type 1 diabetes cohorts. I developed a logistic regression model
+          in DCLP3, calibrated alert thresholds under a nominal budget of two potential false alerts per
+          patient-day, and applied the frozen policy to an internal test set and two external pediatric
+          cohorts (DCLP5, PEDAP), where recall stayed near 79&ndash;83% but the budget was exceeded.
         </p>
       </div>
       <div class="date">2026</div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+
+    <div class="entry">
+      <div>
+        <h3>AI Algorithm Engineer</h3>
+        <p class="org"><a href="https://www.e3ahealth.com/">E3A Healthcare Pte. Ltd.</a></p>
+        <p class="desc">
+          I work on two lines of product algorithms at E3A Healthcare: building machine-learning and
+          deep-learning models on clinical data to predict labor and related clinical outcomes for
+          <a href="https://www.e3ahealth.com/#modoo">Modoo&reg;</a>, the company's AI-powered fetal monitoring
+          platform, and optimizing the signal-processing firmware algorithms for fetal heart-rate monitoring.
+        </p>
+      </div>
+      <div class="date">Jul 2025 &ndash; Present</div>
     </div>
   </section>
 
