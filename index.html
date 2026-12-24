@@ -343,7 +343,7 @@
   </section>
 
   <section id="research">
-    <h2>Research Experience</h2>
+    <h2>Research</h2>
 
     <div class="entry">
       <div>
@@ -354,13 +354,8 @@
           <a href="https://github.com/yuntaoxue2026/BASE-2dFMM">code</a>
         </p>
         <p class="desc">
-          I developed BASE, a smoothing method for a common kind of statistical model. In this model, each
-          subject gives a whole curve over time (for example, activity measured across the day, on several
-          days), and a covariate such as age can change both the height and the shape of the curve. BASE
-          keeps the overall time profile, smooths the differences between days in a basis that matches how
-          those differences vary, and chooses the amount of smoothing with a risk estimate instead of
-          cross-validation. In simulations and on NHANES data it gave more accurate curves than the GCV
-          smoother, and it shows when a simpler pooled fit is the better choice.
+          A smoothing method for two-dimensional functional mixed-effects models that learns the day-contrast
+          basis from the data and picks smoothness with a risk estimate instead of cross-validation.
         </p>
       </div>
       <div class="date">2026</div>
@@ -374,13 +369,8 @@
           <a href="https://doi.org/10.21203/rs.3.rs-12184264/v1">doi:10.21203/rs.3.rs-12184264/v1</a>
         </p>
         <p class="desc">
-          I checked whether a low-blood-sugar warning rule for continuous glucose monitors still works when
-          moved to new patient groups. I trained a logistic regression model on DCLP3 and set alert
-          thresholds that allow only a fixed number of false alerts. I then applied the frozen rule to a
-          held-out test set and to two external cohorts of children (DCLP5, PEDAP). The rule met its
-          false-alert target in the development data, but in both external cohorts it raised more false
-          alerts than allowed, while recall stayed similar. This shows that internal checks alone can
-          understate the false-alert burden in a new population.
+          An external validation showing that hypoglycemia alert thresholds set on one type 1 diabetes cohort
+          raised more false alerts than allowed in two new cohorts of children.
         </p>
       </div>
       <div class="date">2026</div>
