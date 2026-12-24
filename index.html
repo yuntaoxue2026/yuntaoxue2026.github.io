@@ -184,6 +184,18 @@
     overflow-wrap: break-word;
   }
 
+  .desc-list {
+    margin: 8px 0 0;
+    padding-left: 1.15rem;
+    color: var(--body);
+    font-size: 0.96rem;
+    overflow-wrap: break-word;
+  }
+
+  .desc-list li + li {
+    margin-top: 4px;
+  }
+
   /* ---------- Footer ---------- */
 
   footer {
@@ -384,12 +396,21 @@
       <div>
         <h3>AI Algorithm Engineer</h3>
         <p class="org"><a href="https://www.e3ahealth.com/">E3A Healthcare Pte. Ltd.</a></p>
-        <p class="desc">
-          My main project is labor prediction: I build deep learning models on signals collected by wearable
-          devices to forecast labor for <a href="https://www.e3ahealth.com/#modoo">Modoo&reg;</a>, the company's
-          AI-powered fetal monitoring platform. I also optimize the signal-processing firmware algorithms for
-          fetal heart-rate monitoring.
-        </p>
+        <ul class="desc-list">
+          <li>
+            Labor prediction (ML/DL): I build machine learning and deep learning models on wearable signals
+            to forecast labor for <a href="https://www.e3ahealth.com/#modoo">Modoo&reg;</a>, the company's
+            AI-powered fetal monitoring platform, which is used by real users.
+          </li>
+          <li>
+            Wearable biosignal processing: I optimize and debug firmware algorithms for fetal heart-rate
+            monitoring.
+          </li>
+          <li>
+            Data analysis: I analyze readings from jaundice meters, design hypothesis tests and fit
+            regression models.
+          </li>
+        </ul>
       </div>
       <div class="date">Jul 2025 &ndash; Present</div>
     </div>
